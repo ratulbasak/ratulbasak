@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-😄 Spent 9+ years developing the skills to increase velocity, reliability, and quality with a high focus on the system. Deep experience with **AWS**, **Azure**, **GCP**, **Docker**, **Kubernetes**, **Python**, **Terraform**, **Ansible**, and helping organizations instill DevOps for the modern age.
+😄 Spent 10+ years developing the skills to increase velocity, reliability, and quality with a high focus on the system. Deep experience with **AWS**, **Azure**, **GCP**, **Docker**, **Kubernetes**, **Python**, **Terraform**, **Ansible**, and helping organizations instill DevOps for the modern age.
 
 
 ## 🌐 Socials:
